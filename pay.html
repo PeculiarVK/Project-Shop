@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>KONONOV - официальный интернет магазин</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="deps/css/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="deps/css/main.css">
+    <link rel="shortcut icon" href="deps/images/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <div class="wrapper">
+        <header class="header">
+            <div class="header-top py-3">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-3 col-sm-4"> <!--Логотип с названием - переход на главную страницу-->
+                            <div class="logo">
+                                <a class="btn btn-lg d-flex align-items-center h-100" href="index.html" role="button">
+                                    <img src="deps/images/logo.svg" class="img-logo me-2"
+                                        style="width: 50px; height: 50px">
+                                    KONONOV.RU
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 col-md-8 d-none d-md-block ">
+                            <!-- Группа кнопок с информацией для устройств md и выше-->
+                            <div class="btn-group d-flex align-items-center" role="group" aria-label="Basic example">
+                                <a type="button" class="btn" href="about-company.html">О компании</a>
+                                <a type="button" class="btn" href="pay.html">Оплата</a>
+                                <a type="button" class="btn" href="delivery.html">Доставка</a>
+                                <a type="button" class="btn" href="contacts.html">Контакты</a>
+                            </div>
+                        </div>
+                        <div class="header-top-phone col-3 d-none d-xl-flex align-items-center justify-content-end">
+                            <!-- Телефон для устройств lg и выше-->
+                            <a href="tel:+1234567890" class="d-flex align-items-centerh-100">8 800 505-xx-xx</a>
+                        </div>
+                    </div>
+                </div>
+            </div> <!-- .header-top-->
+        </header>
+        <div class="header-bottom sticky-top">
+            <div class="container ">
+                <div class="row ">
+                    <div class="col-xl-3 col-md-6"> <!--Каталог товаров-->
+                        <div class="dropdown" id="dropdownMenu">
+                            <a class="btn h-100 w-100 btmCatalog" href="catologue.html" type="button"
+                                aria-expanded="false" role="button" id="catalog">
+                                Каталог товаров
+                                <i class="fa-solid fa-bars"></i>
+                            </a>
+                            <ul class="dropdown-menu w-100">
+                                <li><a class="dropdown-item" href="#">Автохимия</a></li>
+                                <li><a class="dropdown-item" href="#">Бытовая химия</a></li>
+                                <li><a class="dropdown-item" href="#">Детейлинг</a></li>
+                                <li><a class="dropdown-item" href="#">Оборудование</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mt-md-0 mt-2">
+                        <div class="input-group w-100 h-100 d-flex align-items-center">
+                            <input type="text" class="form-control h-100" placeholder="Например: квик"
+                                aria-describedby="button-addon2">
+                            <button class="btn h-100" type="button" id="button-addon2">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 d-flex align-items-center">
+                        <a href="#" class="btn button-user d-flex align-items-center justify-content-center gap-3 w-100"
+                            data-bs-toggle="modal" data-bs-target="#loginModal">
+                            <i class="fa-regular fa-user"></i>
+                            <div class="text-container">
+                                <span class="text-user">Вход и</span>
+                                <span class="text-user">регистрация</span>
+                            </div>
+                        </a>
+                        <a href="bin.html"
+                            class="btn button-cart d-flex align-items-center justify-content-center gap-3 w-100">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span class="text-cart">Корзина</span>
+                        </a>
+                    </div>
+                </div>
+            </div> <!-- .header-bottom-->
+        </div>
+        <main class="main content">
+            <div class="container">
+                <section class="about-us">
+                    <div class="row mb-5">
+                      <div class="col-12">
+                        <h2 class="section-title">
+                          <span>Оплата</span>
+                        </h2>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="col-12">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid autem ipsum repudiandae maiores
+                          repellendus nobis architecto nesciunt amet exercitationem ex, saepe dolorum perspiciatis pariatur, quae
+                          reprehenderit illo quos eligendi ratione.</p>
+                        <p>Quaerat iusto expedita deleniti minima necessitatibus repellendus reiciendis nihil distinctio eaque
+                          cupiditate harum fuga impedit illum eius, nesciunt sit vitae atque voluptatum nostrum, est omnis
+                          consequuntur. Beatae eos optio consequatur?</p>
+                        <p>Mollitia, similique debitis aliquid a placeat laboriosam accusantium explicabo exercitationem deleniti
+                          obcaecati quaerat eum maiores quidem molestiae minima, alias ad dolore, sequi dolores magnam delectus
+                          maxime? Maiores eum culpa mollitia!</p>
+                        <p>Perferendis nulla itaque exercitationem, sed pariatur unde quo voluptatibus vel, earum optio molestias!
+                          Ipsam nobis, mollitia veniam perferendis at doloremque eum suscipit quo voluptate nesciunt quisquam
+                          quasi neque, corporis atque.</p>
+                        <p>Porro quam cum assumenda qui, nemo consequuntur, nostrum aperiam odit saepe officiis ipsam? Fugit non
+                          molestias iure veniam cupiditate, nemo maiores odit qui dolorem numquam, est dicta facere velit
+                          voluptates.</p>
+                        <p>Nobis numquam tempore rem quos beatae! Dolorem sapiente exercitationem harum, inventore voluptate
+                          mollitia facilis eveniet amet quaerat aut minus iste eaque blanditiis culpa, nam architecto magni fugiat
+                          quis necessitatibus maxime?</p>
+                        <p>Vero quidem officia nisi possimus laborum nesciunt totam natus alias, error, eaque non cupiditate
+                          inventore dignissimos distinctio ipsam odio vel velit necessitatibus veritatis deleniti sed nostrum
+                          aliquam omnis. Voluptatum, nihil.</p>
+                        <p>Debitis optio earum suscipit, quidem quasi tempore unde adipisci pariatur, possimus quisquam ducimus
+                          nisi saepe? Optio, iusto dignissimos nihil, deleniti obcaecati autem iste odio eum illum eius sed eaque
+                          doloremque.</p>
+                        <p>Minus iure ea fuga molestiae harum eos dolor eligendi hic magni ab quasi magnam repudiandae autem vel
+                          repellat obcaecati, tempore praesentium ut possimus eaque ex dicta provident eum veritatis. Aspernatur.
+                        </p>
+                        <p>Iste ullam, exercitationem at amet tenetur unde corporis voluptatum provident, cum sed optio
+                          asperiores? Atque fugiat quasi optio excepturi omnis modi rerum. Culpa laboriosam blanditiis totam
+                          cupiditate quidem. Ratione, aut.</p>
+                        <p>Nam odio aliquid dicta corrupti, rem veritatis delectus sunt! Facilis cumque ea praesentium rem!
+                          Molestias, eligendi. Architecto, animi ut repellat fugiat, iusto iure quas perferendis voluptates rem
+                          quo saepe non!</p>
+                        <p>Est, sapiente voluptatibus, modi blanditiis ipsa quasi ab ipsum, consequuntur quas doloremque possimus.
+                          Cumque dicta fugit voluptatum accusamus dolor soluta sunt similique nam enim vero, quas minus beatae
+                          maxime hic.</p>
+                        <p>Quas delectus quod facilis soluta odit illo, voluptatum provident! Accusamus iusto, et earum ipsa
+                          repellendus aut laborum deserunt consectetur suscipit, velit vel eum nostrum pariatur odio, illum ex
+                          quas tenetur?</p>
+                        <p>Eaque soluta beatae alias quaerat dicta amet omnis fuga quae voluptas neque incidunt, nihil illum ipsum
+                          consequatur ea facilis nobis quidem voluptatum? Officiis facere cupiditate sequi molestiae, suscipit
+                          magni libero!</p>
+                        <p>Earum dolor deserunt, recusandae error odio consequuntur, saepe molestiae delectus distinctio excepturi
+                          dolorem illo. Dicta amet error, unde ea saepe iusto, quis id nesciunt enim itaque, autem ab eligendi
+                          maxime?</p>
+                        <p>Laudantium, iusto atque iste, aspernatur omnis cupiditate ducimus officia obcaecati tempora cumque
+                          inventore, quam beatae blanditiis. Dolorum, doloremque repellendus! Numquam quidem animi, itaque aliquam
+                          modi mollitia? Possimus totam qui tempore.</p>
+                        <p>Fugit dignissimos velit eos at, saepe ad voluptate doloribus, delectus nihil iste vel voluptatibus
+                          laborum! Quasi iure quod, excepturi id, magnam aliquam fugiat repellendus corporis error illo tenetur
+                          consequuntur nisi.</p>
+                        <p>Qui magnam laborum repellendus mollitia odio quasi ex impedit eius doloremque fugit culpa soluta eum
+                          doloribus consectetur accusamus a deleniti provident saepe, eligendi delectus vero voluptates ab!
+                          Veritatis, sunt aperiam.</p>
+                        <p>Accusantium veritatis minima corporis sunt necessitatibus alias mollitia, minus similique. Delectus,
+                          pariatur? Laborum alias ab, iure inventore repellendus, blanditiis eligendi soluta eveniet molestias
+                          harum obcaecati ipsa incidunt hic neque quo.</p>
+                        <p>Nulla cumque possimus temporibus. Officia adipisci consequuntur tenetur ipsam saepe, eaque corrupti
+                          repudiandae, quibusdam amet quidem delectus nobis ex aliquam eligendi voluptate! Vero officia est
+                          repellendus provident commodi alias nihil!</p>
+                      </div>
+                    </div>
+                  </section> <!-- Cекция о нас-->
+            </div>
+        </main> <!-- main -->
+        <footer class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3 col-6">
+                        <h4>Компания</h4>
+                        <ul class="list-unstyled">
+                            <li><a href="index.html">Главная</a></li>
+                            <li><a href="about-company.html">О компании</a></li>
+                            <li><a href="pay.html">Оплата</a></li>
+                            <li><a href="delivery.html">Доставка</a></li>
+                            <li><a href="contacts.html">Контакты</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <h4>Каталог</h4>
+                        <ul class="list-unstyled">
+                            <li><a href="category.html">Автохимия</a></li>
+                            <li><a href="category.html">Бытовая химия</a></li>
+                            <li><a href="category.html">Детейлинг</a></li>
+                            <li><a href="category.html">Оборудование</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <h4>Информация</h4>
+                        <ul class="list-unstyled info-list">
+                            <li>
+                                <i class="fa-solid fa-phone"></i>
+                                <a href="tel:+7800505XXXX">+7 (800)-505-XX-XX</a>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-at"></i>
+                                <a href="mailto:shop@kononov.ru">shop@kononov.ru</a>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-location-dot"></i>
+                                <a class="text-tt">г. Тверь</a>
+                            </li>
+                            <li>
+                                <i class="fa-regular fa-clock"></i>
+                                <a class="text-tt">c 10:00 до 21:00</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <h4>Соц сети</h4>
+                        <ul class="list-unstyled info-list">
+                            <li>
+                                <i class="fa-brands fa-telegram"></i>
+                                <a href="#">Telegram</a>
+                            </li>
+                            <li>
+                                <i class="fa-brands fa-vk"></i>
+                                <a href="#">VK</a>
+                            </li>
+                            <li>
+                                <i class="fa-brands fa-youtube"></i>
+                                <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&ab_channel=RickAstley">YouTube</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </footer> <!-- Footer -->
+    </div>
+    <button id="scrollToTopBtn"><i class="fa-solid fa-angle-up"></i></button>
+    <script src="deps/js/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="deps/js/main.js"></script>
+    <script src="deps/js/scrollToTop.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KONONOV - официальный интернет магазин</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="deps/css/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="deps/css/main.css">
+  <link rel="shortcut icon" href="deps/images/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+  <div class="wrapper">
+    <header class="header">
+      <div class="header-top py-3">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-3 col-sm-4"> <!--Логотип с названием - переход на главную страницу-->
+              <div class="logo">
+                <a class="btn btn-lg d-flex align-items-center h-100" href="index.html" role="button">
+                  <img src="deps/images/logo.svg" class="img-logo me-2" style="width: 50px; height: 50px">
+                  KONONOV.RU
+                </a>
+              </div>
+            </div>
+            <div class="col-lg-6 col-md-8 d-none d-md-block ">
+              <!-- Группа кнопок с информацией для устройств md и выше-->
+              <div class="btn-group d-flex align-items-center" role="group" aria-label="Basic example">
+                <a type="button" class="btn" href="about-company.html">О компании</a>
+                <a type="button" class="btn" href="pay.html">Оплата</a>
+                <a type="button" class="btn" href="delivery.html">Доставка</a>
+                <a type="button" class="btn" href="contacts.html">Контакты</a>
+              </div>
+            </div>
+            <div class="header-top-phone col-3 d-none d-xl-flex align-items-center justify-content-end">
+              <!-- Телефон для устройств lg и выше-->
+              <a href="tel:+1234567890" class="d-flex align-items-centerh-100">8 800 505-xx-xx</a>
+            </div>
+          </div>
+        </div>
+      </div> <!-- .header-top-->
+    </header>
+    <div class="header-bottom sticky-top">
+      <div class="container ">
+          <div class="row ">
+              <div class="col-xl-3 col-md-6"> <!--Каталог товаров-->
+                  <div class="dropdown" id="dropdownMenu">
+                      <a class="btn h-100 w-100 btmCatalog" href="catologue.html" type="button"
+                          aria-expanded="false" role="button" id="catalog">
+                          Каталог товаров
+                          <i class="fa-solid fa-bars"></i>
+                      </a>
+                      <ul class="dropdown-menu w-100">
+                          <li><a class="dropdown-item" href="category.html">Автохимия</a></li>
+                          <li><a class="dropdown-item" href="category.html">Бытовая химия</a></li>
+                          <li><a class="dropdown-item" href="category.html">Детейлинг</a></li>
+                          <li><a class="dropdown-item" href="category.html">Оборудование</a></li>
+                      </ul>
+                  </div>
+              </div>
+              <div class="col-md-6 mt-md-0 mt-2">
+                  <div class="input-group w-100 h-100 d-flex align-items-center">
+                      <input type="text" class="form-control h-100" placeholder="Например: квик"
+                          aria-describedby="button-addon2">
+                      <button class="btn h-100" type="button" id="button-addon2">
+                          <i class="fa-solid fa-magnifying-glass"></i>
+                      </button>
+                  </div>
+              </div>
+              <div class="col-xl-3 d-flex align-items-center">
+                  <a href="#" class="btn button-user d-flex align-items-center justify-content-center gap-3 w-100"
+                      data-bs-toggle="modal" data-bs-target="#loginModal">
+                      <i class="fa-regular fa-user"></i>
+                      <div class="text-container">
+                          <span class="text-user">Вход и</span>
+                          <span class="text-user">регистрация</span>
+                      </div>
+                  </a>
+                  <a href="bin.html"
+                      class="btn button-cart d-flex align-items-center justify-content-center gap-3 w-100">
+                      <i class="fa-solid fa-cart-shopping"></i>
+                      <span class="text-cart">Корзина</span>
+                  </a>
+              </div>
+          </div>
+      </div> <!-- .header-bottom-->
+    </div>
+    <main class="main">
+      <div class="container">
+        <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+          <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h5 class="modal-title" id="loginModalLabel">Вход или регистрация</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <div class="login-box">
+                  <form>
+                    <div class="input-group-text mb-3">
+                      <input type="text" class="form-control" placeholder="Введи" id="login">
+                    </div>
+                    <div class="input-group-text mb-3">
+                      <input type="password" class="form-control" placeholder="Введи" id="password">
+                    </div>
+                    <div class="form-check mb-3">
+                      <input class="form-check-input" type="checkbox" id="remember">
+                      <label class="form-check-label" for="remember">
+                        Запомнить меня
+                      </label>
+                    </div>
+                    <div class="mb-3 text-end">
+                      <a href="#">Забыли пароль?</a>
+                    </div>
+                    <button type="submit" class="btn w-100">ВОЙТИ</button>
+                    <div class="additional-options mt-3 justify-content-end">
+                      <a href="registration.html">Регистрация</a>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-12">
+            <nav class="breadcrumbs">
+              <ul>
+                <li><a class="bread-parent" href="index.html">Главная</a></li>
+                <li><span class="bread-child">Продукция</span></li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3 col-md-4">
+            <div class="sidebar">
+              <div class="catalog-block">
+                <ul>
+                  <li>
+                    <h3 class="section-title">
+                      <span>Продукция</span>
+                    </h3>
+                  </li>
+                  <li><a href="category.html">Автохимия</a></li>
+                  <li><a href="category.html">Бытовая химия</a></li>
+                  <li><a href="category.html">Детейлинг</a></li>
+                  <li><a href="category.html">Оборудование</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-9 col-md-8">
+            <hr class="mt-0">
+            <div class="row">
+              <div class="col-sm-6">
+                <div class="input-group sort mb-3">
+                  <span class="input-group-text">Сортировка:</span>
+                  <select class="form-select">
+                    <option selected>По умолчанию</option>
+                    <option value="1">Название (a-я)</option>
+                    <option value="2">Название (я-a)</option>
+                    <option value="3">Цена (меньше &gt; больше)</option>
+                    <option value="4">Цена (больше &gt; меньше)</option>
+                  </select>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="input-group sort mb-3">
+                  <span class="input-group-text">Показывать:</span>
+                  <select class="form-select">
+                    <option selected>12</option>
+                    <option value="25">24</option>
+                    <option value="48">48</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+            <div class="row"> <!-- Ряд с товарами -->
+              <div class="col-lg-4 col-sm-6 mb-3">
+                <div class="product-card">
+                  <div class="product-image">
+                    <a href="product.html"><img src="deps/images/1.jpg" alt=""></a>
+                  </div>
+                  <div class="product-details">
+                    <h4>
+                      <a href="product.html">Пылесос</a>
+                    </h4>
+                    <p class="product-excerpt">Трехтурбинный пылесос от компании Grass</p>
+                    <div class="product-bottom-details d-flex justify-content-between">
+                      <div class="product-price">
+                        <span>1400</span>₽
+                      </div>
+                      <div class="product-links">
+                        <a class="btn add-to-cart"><i class="fas fa-shopping-cart"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-sm-6 mb-3">
+                <div class="product-card">
+                  <div class="product-image">
+                    <a href="product.html"><img src="deps/images/1.jpg" alt=""></a>
+                  </div>
+                  <div class="product-details">
+                    <h4>
+                      <a href="product.html">Пылесос</a>
+                    </h4>
+                    <p class="product-excerpt">Трехтурбинный пылесос от компании Grass</p>
+                    <div class="product-bottom-details d-flex justify-content-between">
+                      <div class="product-price">
+                        <span>1400</span>₽
+                      </div>
+                      <div class="product-links">
+                        <a class="btn add-to-cart"><i class="fas fa-shopping-cart"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-sm-6 mb-3">
+                <div class="product-card">
+                  <div class="product-image">
+                    <a href="product.html"><img src="deps/images/1.jpg" alt=""></a>
+                  </div>
+                  <div class="product-details">
+                    <h4>
+                      <a href="product.html">Пылесос</a>
+                    </h4>
+                    <p class="product-excerpt">Трехтурбинный пылесос от компании Grass</p>
+                    <div class="product-bottom-details d-flex justify-content-between">
+                      <div class="product-price">
+                        <span>1400</span>₽
+                      </div>
+                      <div class="product-links">
+                        <a class="btn add-to-cart"><i class="fas fa-shopping-cart"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-sm-6 mb-3">
+                <div class="product-card">
+                  <div class="product-image">
+                    <a href="product.html"><img src="deps/images/1.jpg" alt=""></a>
+                  </div>
+                  <div class="product-details">
+                    <h4>
+                      <a href="product.html">Пылесос</a>
+                    </h4>
+                    <p class="product-excerpt">Трехтурбинный пылесос от компании Grass</p>
+                    <div class="product-bottom-details d-flex justify-content-between">
+                      <div class="product-price">
+                        <span>1400</span>₽
+                      </div>
+                      <div class="product-links">
+                        <a class="btn add-to-cart"><i class="fas fa-shopping-cart"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-sm-6 mb-3">
+                <div class="product-card">
+                  <div class="product-image">
+                    <a href="product.html"><img src="deps/images/1.jpg" alt=""></a>
+                  </div>
+                  <div class="product-details">
+                    <h4>
+                      <a href="product.html">Пылесос</a>
+                    </h4>
+                    <p class="product-excerpt">Трехтурбинный пылесос от компании Grass</p>
+                    <div class="product-bottom-details d-flex justify-content-between">
+                      <div class="product-price">
+                        <span>1400</span>₽
+                      </div>
+                      <div class="product-links">
+                        <a class="btn add-to-cart"><i class="fas fa-shopping-cart"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-sm-6 mb-3">
+                <div class="product-card">
+                  <div class="product-image">
+                    <a href="product.html"><img src="deps/images/1.jpg" alt=""></a>
+                  </div>
+                  <div class="product-details">
+                    <h4>
+                      <a href="product.html">Пылесос</a>
+                    </h4>
+                    <p class="product-excerpt">Трехтурбинный пылесос от компании Grass</p>
+                    <div class="product-bottom-details d-flex justify-content-between">
+                      <div class="product-price">
+                        <span>1400</span>₽
+                      </div>
+                      <div class="product-links">
+                        <a class="btn add-to-cart"><i class="fas fa-shopping-cart"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-sm-6 mb-3">
+                <div class="product-card">
+                  <div class="product-image">
+                    <a href="product.html"><img src="deps/images/1.jpg" alt=""></a>
+                  </div>
+                  <div class="product-details">
+                    <h4>
+                      <a href="product.html">Пылесос</a>
+                    </h4>
+                    <p class="product-excerpt">Трехтурбинный пылесос от компании Grass</p>
+                    <div class="product-bottom-details d-flex justify-content-between">
+                      <div class="product-price">
+                        <span>1400</span>₽
+                      </div>
+                      <div class="product-links">
+                        <a class="btn add-to-cart"><i class="fas fa-shopping-cart"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-sm-6 mb-3">
+                <div class="product-card">
+                  <div class="product-image">
+                    <a href="product.html"><img src="deps/images/1.jpg" alt=""></a>
+                  </div>
+                  <div class="product-details">
+                    <h4>
+                      <a href="product.html">Пылесос</a>
+                    </h4>
+                    <p class="product-excerpt">Трехтурбинный пылесос от компании Grass</p>
+                    <div class="product-bottom-details d-flex justify-content-between">
+                      <div class="product-price">
+                        <span>1400</span>₽
+                      </div>
+                      <div class="product-links">
+                        <a class="btn add-to-cart"><i class="fas fa-shopping-cart"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-sm-6 mb-3">
+                <div class="product-card">
+                  <div class="product-image">
+                    <a href="product.html"><img src="deps/images/1.jpg" alt=""></a>
+                  </div>
+                  <div class="product-details">
+                    <h4>
+                      <a href="product.html">Пылесос</a>
+                    </h4>
+                    <p class="product-excerpt">Трехтурбинный пылесос от компании Grass</p>
+                    <div class="product-bottom-details d-flex justify-content-between">
+                      <div class="product-price">
+                        <span>1400</span>₽
+                      </div>
+                      <div class="product-links">
+                        <a class="btn add-to-cart"><i class="fas fa-shopping-cart"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-sm-6 mb-3">
+                <div class="product-card">
+                  <div class="product-image">
+                    <a href="product.html"><img src="deps/images/1.jpg" alt=""></a>
+                  </div>
+                  <div class="product-details">
+                    <h4>
+                      <a href="product.html">Пылесос</a>
+                    </h4>
+                    <p class="product-excerpt">Трехтурбинный пылесос от компании Grass</p>
+                    <div class="product-bottom-details d-flex justify-content-between">
+                      <div class="product-price">
+                        <span>1400</span>₽
+                      </div>
+                      <div class="product-links">
+                        <a class="btn add-to-cart"><i class="fas fa-shopping-cart"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-sm-6 mb-3">
+                <div class="product-card">
+                  <div class="product-image">
+                    <a href="product.html"><img src="deps/images/1.jpg" alt=""></a>
+                  </div>
+                  <div class="product-details">
+                    <h4>
+                      <a href="product.html">Пылесос</a>
+                    </h4>
+                    <p class="product-excerpt">Трехтурбинный пылесос от компании Grass</p>
+                    <div class="product-bottom-details d-flex justify-content-between">
+                      <div class="product-price">
+                        <span>1400</span>₽
+                      </div>
+                      <div class="product-links">
+                        <a class="btn add-to-cart"><i class="fas fa-shopping-cart"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-sm-6 mb-3">
+                <div class="product-card">
+                  <div class="product-image">
+                    <a href="product.html"><img src="deps/images/1.jpg" alt=""></a>
+                  </div>
+                  <div class="product-details">
+                    <h4>
+                      <a href="product.html">Пылесос</a>
+                    </h4>
+                    <p class="product-excerpt">Трехтурбинный пылесос от компании Grass</p>
+                    <div class="product-bottom-details d-flex justify-content-between">
+                      <div class="product-price">
+                        <span>1400</span>₽
+                      </div>
+                      <div class="product-links">
+                        <a class="btn add-to-cart"><i class="fas fa-shopping-cart"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div> <!--Ряд с товарами-->
+            <div class="row"> <!-- Ряд с паггинацией-->
+              <nav aria-label="Page navigation example">
+                <ul class="pagination d-flex justify-content-center align-items-center">
+                  <li class="page-item"><a class="page-link" href="#">Назад</a></li>
+                  <li class="page-item"><a class="page-link" href="#">1</a></li>
+                  <li class="page-item"><a class="page-link" href="#">2</a></li>
+                  <li class="page-item"><a class="page-link" href="#">3</a></li>
+                  <li class="page-item"><a class="page-link" href="#">Вперед</a></li>
+                </ul>
+              </nav>
+            </div> <!-- Ряд с паггинацией-->
+          </div>
+        </div>
+      </div>
+    </main> <!-- main -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-3 col-6">
+            <h4>Компания</h4>
+            <ul class="list-unstyled">
+              <li><a href="index.html">Главная</a></li>
+              <li><a href="about-company.html">О компании</a></li>
+              <li><a href="pay.html">Оплата</a></li>
+              <li><a href="delivery.html">Доставка</a></li>
+              <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 col-6">
+            <h4>Каталог</h4>
+            <ul class="list-unstyled">
+              <li><a href="category.html">Автохимия</a></li>
+              <li><a href="category.html">Бытовая химия</a></li>
+              <li><a href="category.html">Детейлинг</a></li>
+              <li><a href="category.html">Оборудование</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 col-6">
+            <h4>Информация</h4>
+            <ul class="list-unstyled info-list">
+              <li>
+                <i class="fa-solid fa-phone"></i>
+                <a href="tel:+7800505XXXX">+7 (800)-505-XX-XX</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-at"></i>
+                <a href="mailto:shop@kononov.ru">shop@kononov.ru</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-location-dot"></i>
+                <a class="text-tt">г. Тверь</a>
+              </li>
+              <li>
+                <i class="fa-regular fa-clock"></i>
+                <a class="text-tt">c 10:00 до 21:00</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-3 col-6">
+            <h4>Соц сети</h4>
+            <ul class="list-unstyled info-list">
+              <li>
+                <i class="fa-brands fa-telegram"></i>
+                <a href="#">Telegram</a>
+              </li>
+              <li>
+                <i class="fa-brands fa-vk"></i>
+                <a href="#">VK</a>
+              </li>
+              <li>
+                <i class="fa-brands fa-youtube"></i>
+                <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&ab_channel=RickAstley">YouTube</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer> <!-- Footer -->
+  </div>
+  <button id="scrollToTopBtn"><i class="fa-solid fa-angle-up"></i></button>
+  <script src="deps/js/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="deps/js/main.js"></script>
+  <script src="deps/js/scrollToTop.js"></script>
+</body>
+
+</html>
